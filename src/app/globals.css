@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --navy: #010F27; --blue: #00164C; --cyan: #01D0FB; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+
+body {
+  @apply text-gray-100 font-sans antialiased;
+  background:
+    linear-gradient(180deg, rgba(0, 5, 18, 0.72), rgba(0, 9, 28, 0.9)),
+    radial-gradient(circle at 18% 8%, rgba(1, 208, 251, 0.16), transparent 34rem),
+    url('/bg-dots.jpg') center center / cover fixed no-repeat,
+    #020713;
+}
+
+a, button { -webkit-tap-highlight-color: transparent; }
+
+.neon-title {
+  color: #fff;
+  letter-spacing: 0;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.8),
+    0 0 26px rgba(1, 208, 251, 0.85),
+    0 0 52px rgba(0, 89, 255, 0.7);
+}
+
+.neon-text {
+  color: #01D0FB;
+  text-shadow: 0 0 8px rgba(1, 208, 251, 0.95), 0 0 24px rgba(0, 89, 255, 0.72);
+}
+
+.glass {
+  background:
+    linear-gradient(135deg, rgba(1, 15, 39, 0.86), rgba(0, 22, 76, 0.52)),
+    rgba(0, 0, 0, 0.24);
+  border: 1px solid rgba(1, 208, 251, 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 20px 60px rgba(0, 0, 0, 0.35),
+    0 0 34px rgba(1, 208, 251, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.section-title {
+  @apply text-3xl font-black uppercase leading-tight text-white sm:text-4xl;
+  text-shadow: 0 0 24px rgba(1, 208, 251, 0.45);
+}
+
+.eyebrow {
+  @apply text-xs font-black uppercase tracking-[0.28em] text-cyan;
+  text-shadow: 0 0 10px rgba(1, 208, 251, 0.8);
+}

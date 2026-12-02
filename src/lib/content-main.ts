@@ -27,7 +27,8 @@ export const nav: { id: string; label: L<string> }[] = [
 
 export const hero = {
   kicker: { fr: 'Saison fondatrice 2027 · Calendrier prévisionnel', en: 'Founding season 2027 · Provisional calendar' } as L<string>,
-  title: 'MPL Interclub Championship',
+  title: 'SPICE MPL Interclub Championship',
+  titlePartner: { fr: 'Partenaire titre · appellation provisoire', en: 'Title partner · provisional name' } as L<string>,
   year: '2027',
   tagline: 'Every club. Every player. Every point counts.',
   intro: {

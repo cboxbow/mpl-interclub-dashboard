@@ -30,6 +30,14 @@ export const partners = {
     fr: 'Une première saison pour construire le championnat avec les clubs et ceux qui veulent y associer leur marque.',
     en: 'A first season to build the championship with the clubs and with those who want to associate their brand with it.',
   } as L<string>,
+  titlePartner: {
+    label: { fr: 'Partenaire titre', en: 'Title partner' } as L<string>,
+    name: 'SPICE MPL Interclub Championship 2027',
+    note: {
+      fr: 'Appellation et logo à titre d’information, provisoires dans l’attente de la nouvelle identité de Spice.',
+      en: 'Name and logo shown for information only; provisional pending Spice’s new brand identity.',
+    } as L<string>,
+  },
   items: [
     { icon: 'building', title: { fr: 'Présence sur site', en: 'On-site presence' }, text: { fr: 'Dix Friday Nights dans les clubs de l’île, là où se retrouvent joueurs, familles et supporters.', en: 'Ten Friday Nights in clubs across the island, where players, families and supporters meet.' } },
     { icon: 'video', title: { fr: 'Contenus et diffusion', en: 'Content and broadcast' }, text: { fr: 'Photos, vidéos et réseaux sociaux MSRA et MPL pour prolonger l’événement en ligne.', en: 'Photos, videos and the MSRA and MPL social channels to extend the event online.' } },

@@ -12,7 +12,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-cyan/20 bg-[#010712]/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <a href="#top" className="flex items-center gap-3" aria-label="MPL Interclub Championship 2027">
+        <a href="#top" className="flex items-center gap-3" aria-label="SPICE MPL Interclub Championship 2027">
           <img src="/mpl-msra.png" alt="MSRA · Mauritius Padel League" className="h-9 w-auto rounded bg-black/40 object-contain" />
           <span className="hidden text-xs font-black uppercase tracking-[0.2em] text-white sm:block">
             Interclub <span className="text-cyan">2027</span>

@@ -178,7 +178,15 @@ export function Partners() {
     <section id="partners" className="border-y border-cyan/10 bg-black/25">
       <div className={wrap}>
         <Head eyebrow={t(partners.eyebrow)} title={t(partners.title)} intro={t(partners.intro)} />
-        <div className="mt-8 grid gap-4 md:grid-cols-3">
+        <div className="glass mt-8 flex flex-col items-center gap-5 rounded-xl p-6 sm:flex-row">
+          <img src="/spice-logo.png" alt="SPICE" className="h-24 w-24 shrink-0 rounded-full" />
+          <div>
+            <div className="text-xs font-black uppercase tracking-[0.2em] text-cyan">{t(partners.titlePartner.label)}</div>
+            <div className="mt-1 text-xl font-black uppercase text-white sm:text-2xl">{partners.titlePartner.name}</div>
+            <p className="mt-2 text-sm leading-6 text-gray-300">{t(partners.titlePartner.note)}</p>
+          </div>
+        </div>
+        <div className="mt-4 grid gap-4 md:grid-cols-3">
           {partners.items.map(p => (
             <div key={p.title.en} className="glass rounded-xl p-5">
               <Icon name={p.icon} size={24} className="mb-3 text-cyan" />

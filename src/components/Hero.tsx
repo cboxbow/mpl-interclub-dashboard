@@ -32,7 +32,11 @@ export default function Hero() {
 
       <div className="relative z-10 mx-auto grid max-w-7xl gap-8 px-4 pb-16 pt-16 sm:px-6 sm:pt-24 lg:grid-cols-[1fr_340px] lg:items-end lg:px-8 lg:pb-20 lg:pt-32">
         <div className="max-w-3xl">
-          <div className="mb-4 inline-flex border-l-2 border-cyan pl-3 text-[11px] font-black uppercase tracking-[0.24em] text-cyan sm:text-xs">
+          <div className="mb-5 inline-flex items-center gap-3 rounded-full border border-white/15 bg-black/45 py-1.5 pl-1.5 pr-4 backdrop-blur">
+            <img src="/spice-logo.png" alt="SPICE" className="h-10 w-10 rounded-full" />
+            <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-gray-100 sm:text-xs">{t(hero.titlePartner)}</span>
+          </div>
+          <div className="mb-4 flex border-l-2 border-cyan pl-3 text-[11px] font-black uppercase tracking-[0.24em] text-cyan sm:text-xs">
             {t(hero.kicker)}
           </div>
           <h1 className="neon-title text-[2.3rem] font-black uppercase leading-[0.95] sm:text-6xl lg:text-7xl">
